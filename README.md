@@ -1,7 +1,7 @@
-<img align='right' src='./assets/intro.gif' width='200'>
+<img align='right' src='./assets/intro.gif' width='200' alt=''>
 
 <h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/himelmaj/" target="_blank" style="color: #fdd456;">Himel Majumder</a> <img
-src="./assets/hi.gif" height="32" /></h1>
+src="./assets/hi.gif" height="32" alt="" /></h1>
 
 <div style="margin: 10px;">
 <p>
@@ -21,7 +21,7 @@ src="./assets/hi.gif" height="32" /></h1>
 <div>
 <h2>🚀 Tech Stack 🚀</h2>
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,npm,nodejs,expressjs,mongodb,mysql,graphql,fastapi,python,prisma,laravel,php,git,github,docker,postman,vercel,aws,googlecloud,vscode,pycharm,phpstorm,webstorm,windows,linux)
+![HTML, CSS, JavaScript, React, Tailwind CSS, Vite, npm, Node.js, Express, MongoDB, MySQL, GraphQL, FastAPI, Python, Prisma, Laravel, PHP, Git, GitHub, Docker, Postman, Vercel, AWS, Google Cloud, VS Code, PyCharm, PhpStorm, WebStorm, Windows and Linux](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,npm,nodejs,expressjs,mongodb,mysql,graphql,fastapi,python,prisma,laravel,php,git,github,docker,postman,vercel,aws,googlecloud,vscode,pycharm,phpstorm,webstorm,windows,linux)
 </div>
 
 
